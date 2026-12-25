@@ -19,7 +19,7 @@ Failing on day 0 probably wouldn't count, so here's my mandatory entry for [twel
 | [Writehaven](https://iter.ca/post/writehaven/) ([Partiful](https://partiful.com/e/3y7mafbJBT51U0DySxPf)) | Oct 4 & Nov 22 | ~40 | 400 words/hour | ~60 | — |
 | [Animal Inkhaven](https://meerazassenhaus.substack.com/p/animal-people-need-to-stop-lurking) | Oct 13 | 10 | 1 | 8 | **80%** |
 | [int/haven](https://luma.com/nypnvbga) | Oct 17–18 | 23 | 1 | ~18 | — |
-| [Egghaven](https://jonnyspicer.com/egghaven/) | Oct 26–Nov 4 | 2 | 10 and 5 | 14 | 100% |
+| [Egghaven](https://jonnyspicer.com/egghaven/) | Oct 26–Nov 4 | 2 | 10 and 5 | 15 | 100% |
 | [Just Write](https://justwrite.club/members) | Nov 1–30 | 69 | 4 | 287 | **87%** |
 | [RLLW](https://rllesswrong.substack.com/archive) | Nov 2026–Jan 2027 | 2 | 4 | 5 | Ongoing |
 | [30 Days of Inkmas](https://aadillpickle.substack.com/p/lock-yourself-in-a-room-doing-5-beats) ([second post](https://aadillpickle.substack.com/p/my-childlike-creativity-purity-and)) | Nov 25–Dec 25 | ~5 | 26 | ~60 | — |
