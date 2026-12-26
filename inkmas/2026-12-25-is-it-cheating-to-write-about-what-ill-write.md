@@ -7,27 +7,27 @@ Failing on day 0 probably wouldn't count, so here's my mandatory entry for [twel
 <details>
 <summary>Slopped table of like 15 other Inkhaven-style writing challenges</summary>
 
-| Event | Dates | Participants | Posts per person required | Total posts | Success rate |
+| Event | Dates | Participants | Goal per person | Total posts | Success rate |
 | --- | --- | ---: | --- | ---: | ---: |
-| [Halfhaven](https://www.lesswrong.com/posts/HdHneBqRzpWQbpEe3/halfhaven-digest-6-retrospective) | Oct 2025–mid 2026 | ~30 | 30 in 60 days | ~350 | 30% |
+| [Halfhaven](https://www.lesswrong.com/posts/HdHneBqRzpWQbpEe3/halfhaven-digest-6-retrospective) | Oct–Nov 2025 | 23 | 30 in 61 days | [~300](https://taylorgordonlunt.substack.com/p/halfhaven-digest-6-retrospective) | 30% |
 | [Scherlis's house](https://adam.scherl.is/blog/ftl-travel/) | Nov 2025 | ~4 | 30 | ~25 | — |
 | [Blog-a-thon](https://partiful.com/e/D8OlMCo6OXtxcLbe5BDW) | Nov 16, 2025 | 26 | 3 | ~60 | — |
-| [Inkhovel](https://quinoam.substack.com/p/my-inkhaven-fomo/comment/395206848) | Apr 2026 | 2 | ~30 | ~25 | — |
+| [Inkhovel](https://quinoam.substack.com/p/my-inkhaven-fomo/comment/395206848) | Apr 2026 | 2 | 30 | ~25 | — |
 | [Lazyhaven](https://sunkht.substack.com/p/a-temporary-end-for-this-substack) | Aug 2026 onward | ~5 | Self-selected | ~20 | — |
-| [Inscribe](https://inscribe-residency.com/) ([teapawt](https://www.nitter.cf/miss_glassy)) | Aug 29–Sep 5 | 20 | 5 | ~105 | **100%** |
-| [Pirate Inkhaven](https://termina.digital/blog/the-decision-to-be-neglectful) | Sep 2026 | ~5 | 30 | ~50 | — |
-| [Writehaven](https://iter.ca/post/writehaven/) ([Partiful](https://partiful.com/e/3y7mafbJBT51U0DySxPf)) | Oct 4 & Nov 22 | ~40 | 400 words/hour | ~60 | — |
-| [Animal Inkhaven](https://meerazassenhaus.substack.com/p/animal-people-need-to-stop-lurking) | Oct 13 | 10 | 1 | 8 | **80%** |
+| [Inscribe](https://inscribe-residency.com/) | Aug 29–Sep 5 | 20 | 5 | [104](https://x.com/yearning_slav/status/2097628766218461409) | [100%](https://x.com/yearning_slav/status/2097626748712059150) |
+| [Pirate Inkhaven](https://termina.digital/blog/the-decision-to-be-neglectful) | Sep 2026 | ~5 | 1/day | ~50 | — |
+| [Writehaven](https://iter.ca/post/writehaven/) | Oct 4 & Nov 22 | ~40 | 400 words/hour | ~60 | — |
+| [Animal Inkhaven](https://meerazassenhaus.substack.com/p/animal-people-need-to-stop-lurking) | Oct 13 | 10 | 1 | 8 | 80% |
 | [int/haven](https://luma.com/nypnvbga) | Oct 17–18 | 23 | 1 | ~18 | — |
 | [Egghaven](https://jonnyspicer.com/egghaven/) | Oct 26–Nov 4 | 2 | 10 and 5 | 15 | 100% |
-| [Just Write](https://justwrite.club/members) | Nov 1–30 | 69 | 4 | 287 | **87%** |
-| [RLLW](https://rllesswrong.substack.com/archive) | Nov 2026–Jan 2027 | 2 | 4 | 5 | Ongoing |
-| [30 Days of Inkmas](https://aadillpickle.substack.com/p/lock-yourself-in-a-room-doing-5-beats) ([second post](https://aadillpickle.substack.com/p/my-childlike-creativity-purity-and)) | Nov 25–Dec 25 | ~5 | 26 | ~60 | — |
-| [12 Days of Inkmas](https://twelvedaysofinkmas.blog/posts/) | Dec 25–Jan 5 | 20 | 12 | 6 so far | Ongoing |
+| [Just Write](https://justwrite.club/members) | Nov 1–30 | 69 | 4 | 287 | 87% |
+| [RLLW](https://rllesswrong.substack.com/p/announcing-rllw-reinforcement-learning) | Nov 2026–Jan 2027 | 2 | 4 | 5 | Ongoing |
+| [30 Days of Inkmas](https://aadillpickle.substack.com/p/lock-yourself-in-a-room-doing-5-beats) | Nov 25–Dec 25 | 6+ | 26–31 | ~100 | — |
+| [12 Days of Inkmas](https://twelvedaysofinkmas.blog/) | Dec 25–Jan 5 | 21 | 12 | [10 so far](https://twelvedaysofinkmas.blog/posts/) | Ongoing |
 | **Clones combined** | | **~260** | | **~1,100** | |
-| **[Inkhaven #1](https://www.inkhaven.blog/)** | Nov 2025 | 41 | 30 | 1,500+ | **100%** |
-| **[Inkhaven #2](https://www.inkhaven.blog/spring-26)** | Apr 2026 | 55 | 30 | 1,900+ | **98%** |
-| **[Inkhaven #3](https://www.inkhaven.blog/fall-26)** | Nov 11–Dec 10 | 45 | 30 | ~1,700 | ~95% |
+| **[Inkhaven #1](https://www.inkhaven.blog/fall-25)** | Nov 2025 | 41 | 30 | 1,500+ | [100%](https://www.inkhaven.blog/inkhaven-3-announcement) |
+| **[Inkhaven #2](https://www.inkhaven.blog/spring-26)** | Apr 2026 | 55 | 30 | 1,900+ | [98%](https://www.inkhaven.blog/inkhaven-3-announcement) |
+| **[Inkhaven #3](https://www.inkhaven.blog/fall-26)** | Nov 11–Dec 10 | 45 | 30 | ~1,700 | [~94%](https://manifold.markets/jimbot/how-many-of-the-43-inkhaven-3-resid) |
 | **Inkhaven combined** | | **141** | | **~5,100** | **~98%** |
 
 </details>
