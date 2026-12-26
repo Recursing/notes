@@ -1,4 +1,4 @@
-# On successionism
+# Most arguments against successionism are surprisingly bad
 
 Most arguments against all forms of [successionism](https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism) are surprisingly bad.
 
