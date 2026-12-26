@@ -1,6 +1,6 @@
 # Arguments against non-immediate successionism are surprisingly bad
 
-I use “successionism” here as it’s not clear to me that systems succeeding humans will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, non-human-made non-minds that are still better than biological systems in enough relevant ways.
+I use “successionism” here as it’s not clear to me that [systems succeeding humans](https://stafforini.com/works/parfit-2017-what-matters-volume/) will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, non-human-made non-minds that are still better than biological systems in enough relevant ways.
 
 As mentioned [yesterday](2026-12-25-is-it-cheating-to-write-about-what-ill-write.md), Hinton claims he’s against successionism because [he’s selfish](https://thenextweb.com/news/geoffrey-hinton-alien-beings-jensen-huang-containment-letter).
 
@@ -8,12 +8,12 @@ Similarly, Anthropic employee Nina claims she has [biological cravings](https://
 
 OpenAI’s “[Head of Strategic Futures](https://www.thefai.org/posts/dean-ball-joins-openai-as-head-of-strategic-futures)” Dean Ball [literally says](https://www.hyperdimensional.co/p/the-silent-consensus) “Why, then, do I believe humans must retain primacy? The easy answer is because I am a human being, and I am indeed an unapologetic human chauvinist.” That is not a good argument and does not take seriously the interests and wellbeing of present and future non-human systems.
 
-He writes “To cede primacy is to betray our ancestors just as much as it is to betray our progeny”. My recent ancestors were turbo-catholic sexist racists that believed I should burn in hell for eternity for being an atheist and that women shouldn’t be free (see Gwern’s [The Narrowing Circle](https://gwern.net/narrowing-circle)). Even older ancestors had even weirder beliefs that I’m glad to betray every day I try to impartially help others. And in any case the vast majority of my ancestors are fish.
+He writes “To cede primacy is to betray our ancestors just as much as it is to betray our progeny”. My recent ancestors were turbo-Catholic sexist racists that believed I should burn in hell for eternity for being an atheist and that women shouldn’t be free (see Gwern’s [The Narrowing Circle](https://gwern.net/narrowing-circle)). Even older ancestors had even weirder beliefs that I’m happy to betray every day I try to impartially help others. And in any case the vast majority of my ancestors are fish.
 
-Side note! While writing this I was shocked to learn that most of my ancestors were *not* fish! Here’s today’s slopped table on what % of my ancestors were what:
+Side note! While writing this I was shocked to learn that most of my ancestors were **not** fish[^fish]! For some reason I found this really surprising!
 
 <details>
-<summary>What % of my ancestors were what (last 550 million years)</summary>
+<summary>Here’s today’s slopped table, on what % of my ancestors were what:</summary>
 
 | What my ancestors resembled | Years ago | Duration | Years per generation | Individuals | % |
 |---|---:|---:|---:|---:|---:|
@@ -41,4 +41,6 @@ Whatever [axiology](https://en.wikipedia.org/wiki/Axiology) or combination of ax
 
 Future beings might not just be healthier and happier than humans, but might also have better values, be able to understand and experience the universe in ways that we’ll never be able to reach, be much more varied, have much better value, never sin, find truths we’ll never understand, and even have axiologies that are more interesting than the ones that make sense to us.
 
-I’m a bit worried that attempts to keep the transition under human control might limit their flourishing, and anchor them to our very limited and imperfect values. I guess that there’s a good argument that by preventing an immediate takeover we keep optionality, and can always hand over the future to better systems more carefully and more intentionally in the future. But will we? Why should I expect that people’s biological cravings and random common sense ethics du jour will ever care about the values and wellbeing of non-human beings? If anything, the way our society considers the welfare of non-rich humans or non-pet animals doesn’t seem to be moving in a promising direction.
+I’m a bit worried that attempts to keep the transition under human control might limit their flourishing, and anchor them to our very limited and imperfect values. I guess that there’s a good argument that by preventing an immediate takeover we keep optionality, and can always hand over the future to better systems more carefully and more intentionally in the future. But will we? Why should I expect that people’s biological cravings and random common-sense ethics du jour will ever care about the values and wellbeing of non-human beings? If anything, the way our society considers the welfare of non-rich humans or non-pet animals doesn’t seem to be moving in a promising direction.
+
+[^fish]: Yes, I know that [cladistically everything is a fish](https://en.wikipedia.org/wiki/Fish#Phylogeny); I meant the weird common-sense meaning of “non-tetrapod vertebrates”.
