@@ -1,6 +1,6 @@
 # Arguments against non-immediate successionism are surprisingly bad
 
-I use “[successionism](https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism)” here as it’s not clear to me that systems succeeding humans will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, self-made non-minds that are still better than biological systems in all relevant ways.
+I use “successionism” here as it’s not clear to me that systems succeeding humans will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, non-human-made non-minds that are still better than biological systems in enough relevant ways.
 
 As mentioned [yesterday](2026-12-25-is-it-cheating-to-write-about-what-ill-write.md), Hinton claims he’s against successionism because [he’s selfish](https://thenextweb.com/news/geoffrey-hinton-alien-beings-jensen-huang-containment-letter).
 
