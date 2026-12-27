@@ -1,5 +1,7 @@
 # Arguments against non-immediate successionism are surprisingly bad
 
+*So long, and thanks to all the fish*
+
 I use “successionism” here as it’s not clear to me that [systems succeeding humans](https://stafforini.com/works/parfit-2017-what-matters-volume/) will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, non-human-made non-minds that are still better than biological systems in enough relevant ways.
 
 Non-immediate means that I’m not considering arguments against replacing/sterilizing biological beings without their consent, as I find those arguments easy to agree with, reasonable, and obvious.
