@@ -8,7 +8,7 @@ I use “successionism” here instead of “AI successionism” or “digital m
 
 As mentioned [yesterday](2026-12-25-is-it-cheating-to-write-about-what-ill-write.md), Hinton claims he’s against successionism because [he’s selfish](https://thenextweb.com/news/geoffrey-hinton-alien-beings-jensen-huang-containment-letter).
 
-Similarly, Anthropic employee Nina claims she has [biological cravings](https://www.lesswrong.com/posts/MDgEfWPrvZdmPZwxf/why-i-am-not-a-successionist) for feeling related to her successors, and it’s important to take into account that lots of influential people have those cravings, but even she allows for an “extremely gradual” form of successionism by better beings, as long as every step of the chain consents to not reproducing, or reproducing in an improved way.
+Similarly, Anthropic employee Nina says her opposition comes from “[a preference toward my own kind. This is hardwired in me from biology](https://www.lesswrong.com/posts/MDgEfWPrvZdmPZwxf/why-i-am-not-a-successionist)”, and it’s important to take into account that lots of influential people have that preference, but even she allows for “extremely gradual” human improvement, as long as each generation endorses the next and descends from it.
 
 OpenAI’s “[Head of Strategic Futures](https://www.thefai.org/posts/dean-ball-joins-openai-as-head-of-strategic-futures)” Dean Ball [literally says](https://www.hyperdimensional.co/p/the-silent-consensus) “Why, then, do I believe humans must retain primacy? The easy answer is because I am a human being, and I am indeed an unapologetic human chauvinist.” That is not a good argument and does not take seriously the interests and wellbeing of present and future non-human systems.
 
