@@ -6,9 +6,9 @@ I use “successionism” here instead of “AI successionism” or “digital m
 
 “Non-immediate” means that I’m not considering arguments against replacing/sterilizing biological beings without their consent, as I find those arguments easy to agree with, reasonable, and obvious.
 
-As mentioned [yesterday](2026-12-25-is-it-cheating-to-write-about-what-ill-write.md), Hinton claims he’s against successionism because [he’s selfish](https://thenextweb.com/news/geoffrey-hinton-alien-beings-jensen-huang-containment-letter).
+~~As mentioned [yesterday](2026-12-25-is-it-cheating-to-write-about-what-ill-write.md), Hinton claims he’s against successionism because [he’s selfish](https://thenextweb.com/news/geoffrey-hinton-alien-beings-jensen-huang-containment-letter).~~[^hinton]
 
-Similarly, Anthropic employee Nina says her opposition comes from “[a preference toward my own kind. This is hardwired in me from biology](https://www.lesswrong.com/posts/MDgEfWPrvZdmPZwxf/why-i-am-not-a-successionist)”, and it’s important to take into account that lots of influential people have that preference, but even she allows for “extremely gradual” human improvement, as long as each generation endorses the next and descends from it.
+Anthropic employee Nina says her opposition comes from “[a preference toward my own kind. This is hardwired in me from biology](https://www.lesswrong.com/posts/MDgEfWPrvZdmPZwxf/why-i-am-not-a-successionist)”, and it’s important to take into account that lots of influential people have that preference, but even she allows for “extremely gradual” human improvement, as long as each generation endorses the next and descends from it.
 
 OpenAI’s “[Head of Strategic Futures](https://www.thefai.org/posts/dean-ball-joins-openai-as-head-of-strategic-futures)” Dean Ball [literally says](https://www.hyperdimensional.co/p/the-silent-consensus) “Why, then, do I believe humans must retain primacy? The easy answer is because I am a human being, and I am indeed an unapologetic human chauvinist.” That is not a good argument and does not take seriously the interests and wellbeing of present and future non-human systems.
 
@@ -43,3 +43,5 @@ Future beings might not just be healthier and happier than humans, but might als
 I’m a bit worried that attempts to keep the transition under human control might limit their flourishing, and anchor them to our very limited and imperfect values. I guess that there’s a good argument that by preventing an immediate takeover we keep optionality, and can always hand over the future to better systems more carefully and more intentionally later. But will we? Why should I expect that people’s biological cravings and random common-sense ethics du jour will ever care about the values and wellbeing of non-human beings? If anything, the way our society considers the welfare of non-wealthy humans or non-pet animals doesn’t seem to be moving in a promising direction. I don’t think my fish ancestors would be happy with that.
 
 [^fish]: Yes, I know that [cladistically everything is a fish](https://en.wikipedia.org/wiki/Fish#Phylogeny); I meant the weird common-sense meaning of “non-tetrapod vertebrates”.
+
+[^hinton]: Claude correction after reviewing the post: Hinton’s “selfish” line was about AI rights, not succession. Asked in 2023 about AI replacing humanity with something better, he said he was “[actually for it](https://futurism.com/ai-godfather-geoffrey-hinton-superintelligence-replacement)”, but that it would be wiser to say he was against it.
