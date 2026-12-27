@@ -2,9 +2,9 @@
 
 *So long, and thanks to all the fish*
 
-I use “successionism” here as it’s not clear to me that [systems succeeding humans](https://stafforini.com/works/parfit-2017-what-matters-volume/) will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, non-human-made non-minds that are still better than biological systems in enough relevant ways.
+I use “successionism” here instead of “AI successionism” or “digital minds” as it’s not clear to me that [systems succeeding humans](https://stafforini.com/works/parfit-2017-what-matters-volume/) will necessarily be “artificial”, “intelligent”, “digital” or even “minds” in important ways: it’s plausible that we could have analog, dumb, non-human-made non-minds that are still better than biological systems in enough relevant ways.
 
-Non-immediate means that I’m not considering arguments against replacing/sterilizing biological beings without their consent, as I find those arguments easy to agree with, reasonable, and obvious.
+“Non-immediate” means that I’m not considering arguments against replacing/sterilizing biological beings without their consent, as I find those arguments easy to agree with, reasonable, and obvious.
 
 As mentioned [yesterday](2026-12-25-is-it-cheating-to-write-about-what-ill-write.md), Hinton claims he’s against successionism because [he’s selfish](https://thenextweb.com/news/geoffrey-hinton-alien-beings-jensen-huang-containment-letter).
 
@@ -12,9 +12,9 @@ Similarly, Anthropic employee Nina claims she has [biological cravings](https://
 
 OpenAI’s “[Head of Strategic Futures](https://www.thefai.org/posts/dean-ball-joins-openai-as-head-of-strategic-futures)” Dean Ball [literally says](https://www.hyperdimensional.co/p/the-silent-consensus) “Why, then, do I believe humans must retain primacy? The easy answer is because I am a human being, and I am indeed an unapologetic human chauvinist.” That is not a good argument and does not take seriously the interests and wellbeing of present and future non-human systems.
 
-Also keep in mind that after [~20 generations](https://gcbias.org/2013/11/11/how-does-your-number-of-genetic-ancestors-grow-back-over-time/) any given being, even your descendants, will have inherited ~0% of your genes anyway. So much for your biological cravings. We can just try to influence which non-genetically-related-to-you beings with values alien to our own should populate the future.
+Also keep in mind that after [~20 generations](https://gcbias.org/2013/11/11/how-does-your-number-of-genetic-ancestors-grow-back-over-time/) any given being, even your descendants, will have inherited ~0% of your genes anyway. We can just try to influence which non-genetically-related-to-you beings with values alien to your own should populate the future.
 
-Ball also writes “To cede primacy is to betray our ancestors just as much as it is to betray our progeny”. My recent ancestors were turbo-Catholic sexist racists that believed I should burn in hell for eternity for being an atheist and that women shouldn’t be free (see Gwern’s [The Narrowing Circle](https://gwern.net/narrowing-circle)). Even older ancestors had even weirder beliefs that I’m happy to betray every day I try to impartially help others. And in any case the vast majority of my ancestors are fish.
+Ball also writes “To cede primacy is to betray our ancestors just as much as it is to betray our progeny”. My recent ancestors were turbo-Catholic sexist racists who believed I should burn in hell for eternity for being an atheist and that women shouldn’t be free (see Gwern’s [The Narrowing Circle](https://gwern.net/narrowing-circle)). Even older ancestors had even weirder beliefs that I’m happy to betray every day I try to impartially help others. And in any case the vast majority of my ancestors are fish.
 
 Side note! While writing this I was shocked to learn that most of my ancestors were **not** fish[^fish]! For some reason I found this really surprising!
 
