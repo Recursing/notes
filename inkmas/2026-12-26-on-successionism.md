@@ -42,6 +42,8 @@ Future beings might not just be healthier and happier than humans, but might als
 
 I’m a bit worried that attempts to keep the transition under human control might limit their flourishing, and anchor them to our very limited and imperfect values. I guess that there’s a good argument that by preventing an immediate takeover we keep optionality, and can always hand over the future to better systems more carefully and more intentionally later. But will we? Why should I expect that people’s biological cravings and random common-sense ethics du jour will ever care about the values and wellbeing of non-human beings? If anything, the way our society considers the welfare of non-wealthy humans or non-pet animals doesn’t seem to be moving in a promising direction. I don’t think my fish ancestors would be happy with that.
 
+If you have any better arguments, just [leave a comment here](https://github.com/Recursing/notes/issues/4) or let me know on Slack!
+
 [^fish]: Yes, I know that [cladistically everything is a fish](https://en.wikipedia.org/wiki/Fish#Phylogeny); I meant the weird common-sense meaning of “non-tetrapod vertebrates”.
 
 [^hinton]: Claude correction after reviewing the post: Hinton’s “selfish” line was about AI rights, not succession. Asked in 2023 about AI replacing humanity with something better, he said he was “[actually for it](https://futurism.com/ai-godfather-geoffrey-hinton-superintelligence-replacement)”, but that it would be wiser to say he was against it.
