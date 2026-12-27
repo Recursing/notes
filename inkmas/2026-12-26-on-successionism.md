@@ -21,24 +21,16 @@ Side note! While writing this I was shocked to learn that most of my ancestors w
 <details>
 <summary>Here’s today’s slopped table, on what % of my ancestors were what:</summary>
 
-| What my ancestors resembled | Years ago | Duration | Years per generation | Individuals (one per generation) | % | Individuals by headcount (rough, from genetic diversity) | % by headcount (rough) |
+| What my ancestors resembled | Years ago | Duration | Years per generation | Generations | % of generations | Ancestors (rough estimate) | % of ancestors |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Lancelet-like swimmers | 550–520M | 30M | 2 (0.8–4.5) | 15M | 10% (2–28) | 6T–100T | 46% (14–81) |
-| Jawless fish | 520–450M | 70M | 2.5 (1–6) | 28M | 19% (7–38) | 1T–30T | 14% (2–37) |
-| Early jawed fish | 450–420M | 30M | 4 (2–10) | 7.5M | 5% (1–12) | 300B–5T | 3% (0.4–10) |
-| Lobe-finned fish | 420–390M | 30M | 8 (4–16) | 3.8M | 3% (1–5) | 100B–2T | 1% (0.1–3) |
-| Amphibian-like animals | 390–340M | 50M | 8 (4–14) | 6.3M | 4% (2–9) | 200B–3T | 2% (0.3–6) |
-| Lizard-like animals | 340–280M | 60M | 4 (2–8) | 15M | 10% (4–20) | 500B–8T | 5% (0.7–14) |
-| Mammal-like animals (therapsids) | 280–200M | 80M | 4 (2–8) | 20M | 14% (6–25) | 400B–7T | 4% (0.6–12) |
-| Early small mammals, still slow-growing | 200–130M | 70M | 5 (3–9) | 14M | 10% (4–17) | 1T–10T | 8% (2–21) |
-| Later small, furry, shrew-like mammals | 130–60M | 70M | 2.5 (1.3–4.5) | 28M | 19% (8–33) | 2T–20T | 16% (3–38) |
-| Early, lemur-like primates | 60–45M | 15M | 5 (2.5–8) | 3M | 2% (0.4–5) | 50B–700B | 0.5% (0.07–1) |
-| Monkey-like primates | 45–25M | 20M | 9 (6–13) | 2.2M | 1.5% (0.7–2.5) | 40B–400B | 0.3% (0.04–0.7) |
-| Nonhuman apes | 25–7M | 18M | 16 (12–22) | 1.1M | 0.8% (0.4–1.1) | 10B–100B | 0.1% (0.02–0.3) |
-| Increasingly bipedal apes | 7–2.8M | 4.2M | 23 (18–27) | 180k | 0.1% (0.06–0.2) | 700M–20B | <0.1% |
-| Earlier humans (*Homo*) | 2.8M–300k | 2.5M | 25 (21–29) | 100k | 0.07% (0.04–0.09) | 300M–6B | <0.1% |
-| Modern humans (*Homo sapiens*) | 300k–present | 300k | 27 (23–31) | 11k | 0.008% (0.005–0.01) | 30M–700M | <0.1% |
-| **Total** | **550M–present** | **550M** | | **~144M (120–220M)** | **100%** | **30T–200T** | **100%** |
+| Lancelet-like swimmers | 550–520M | 30M | 2 | 15M | 10% | 6T–100T | 46% (14–81) |
+| **Fish** | 520–390M | 130M | 3 | 39M | **27%** | 3T–30T | **18% (4–42)** |
+| Amphibian- and lizard-like animals | 390–280M | 110M | 5 | 21M | 15% | 1T–10T | 7% (1–18) |
+| Mammal-like animals (therapsids) | 280–200M | 80M | 4 | 20M | 14% | 400B–7T | 4% (0.6–12) |
+| Small, furry, shrew-like mammals | 200–60M | 140M | 3 | 42M | 29% | 5T–30T | 24% (7–49) |
+| Lemurs, monkeys and apes | 60–2.8M | 57M | 9 | 6.5M | 4% | 200B–1T | 0.8% (0.2–2) |
+| **Humans (*Homo*)** | 2.8M–now | 2.8M | 25 | 110k | **0.08%** | 400M–6B | **<0.1%** |
+| **Total** | **550M–now** | **550M** | | **144M** | **100%** | **30T–200T** | **100%** |
 
 </details>
 
