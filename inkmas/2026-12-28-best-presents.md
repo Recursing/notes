@@ -1,11 +1,11 @@
 # Living list of best presents
 
-Every birthday/Christmas/occasion, you ~~have to~~ get to give presents to people, and it’s always hard and [annoying](https://slatestarcodex.com/2019/12/24/acc-should-you-have-a-merry-christmas/).
+Every birthday/Christmas/occasion, you ~~have to~~ get to give presents to people, and it’s always hard and [annoying and inefficient](https://slatestarcodex.com/2019/12/24/acc-should-you-have-a-merry-christmas/).
 Most presents you give or receive are useless, unwanted, things people already have or don’t use or don’t care about. Most people I know don’t appreciate most gifts all that much.
 
 So every few months I end up desperately asking people what’s the best gift they’ve ever given, received, or seen received by someone they care about; I think about it for a while, I choose something, and forget about it until the next gift-giving thing comes up a few months later.
 
-So let’s make a living list, where I ask everyone once and for all (including you, dear reader) for the best gifts they ever gave or got. I should also make a point of asking this to every person I know so I can populate this list accordingly.
+So let’s make a living list, where I ask everyone once and for all (including you, dear reader) for the best gifts you ever gave or got. I should also make a point of asking this to every person I know so I can populate this list accordingly.
 
 ## The list so far
 
@@ -46,7 +46,7 @@ Someone recently mentioned a vacation with someone close to them, or an escape r
 
 The best presents I’ve ever received are definitely support when I was struggling, or sick (e.g. someone hosting me in Berlin in 2023 when I had covid). Tons of people helped me out tons of times. Those are by far the best gifts I ever got, but that’s boring and not a useful list to scroll next time I need a gift for someone, so it doesn’t really count for this.
 
-Other cool gifts I got are great posts, e.g. the best post from Inkmas so far, for me at least. [Every “feeling the AGI” post](https://nonhumeananimal.substack.com/p/every-feeling-the-agi-post) was amazing, but I’d say the best recent one on this theme was [this LessWrong banger](https://www.lesswrong.com/posts/JH6tJhYpnoCfFqAct/the-company-man) earlier this year. Those are better than any Christmas present I’ve ever received. Including chocolate.
+Other cool gifts I got are great posts. The best post from Inkmas so far, for me at least, is [Every “feeling the AGI” post](https://nonhumeananimal.substack.com/p/every-feeling-the-agi-post). It was amazing, but I’d say the best recent one on this theme was [this LessWrong banger](https://www.lesswrong.com/posts/JH6tJhYpnoCfFqAct/the-company-man) earlier this year. Those are better than any Christmas present I’ve ever received. Including chocolate.
 But this list tries to be about all-timers, not recent things, and the EA Forum post [The Unweaving of a Beautiful Thing](https://forum.effectivealtruism.org/posts/mCtZF5tbCYW2pRjhi/the-unweaving-of-a-beautiful-thing) is definitely up there. [Bonds That Make Us Free](https://www.goodreads.com/en/book/show/310194.Bonds_That_Make_Us_Free) and [Gödel, Escher, Bach](https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach) were also amazing gifts, both from the people who mentioned them to me and from the people who wrote them. Those definitely go near the top of the best presents I’ve ever received.
 
 But I think my favorite gift truly has been seeing people support my birthday fundraisers ([this year’s](https://www.givingwhatwecan.org/fundraisers/lorenzos-31st-birthday) [two](https://benefficienza.it/raccolta-fondi/lorenzo-buonanno-2026/), [the previous one](https://benefficienza.it/raccolta-fondi/lorenzo-buonanno-2025/), and [the one before](https://www.againstmalaria.com/italy2023)).
@@ -70,4 +70,5 @@ So you just send money, expecting that it’s going to save lives, and maybe you
 
 ## You
 
-Please let me know the very best gifts you know about! Not what you expect people to like or vaguely like or the least bad one you got this Christmas, but stuff that you or others actually loved, ideally for months or years. You can [leave a comment here](https://github.com/Recursing/notes/issues), let me know on Slack, on the EA Forum, or at https://t.me/Recursing, so I can add them to this list.
+Please let me know the very best gifts you know about! Not what you expect people to like or vaguely like or the least bad one you got this Christmas, but stuff that you or others actually loved, ideally for months or years. You can [leave a comment here](https://github.com/Recursing/notes/issues/5), let me know on Slack, on the EA Forum, or at https://t.me/Recursing, so I can add them to this list.
+
