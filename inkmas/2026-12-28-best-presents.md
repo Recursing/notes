@@ -9,7 +9,7 @@ So let’s make a living list, where I ask everyone once and for all (including 
 
 ## The list so far
 
-1. A hammock (Amazon link to be added later)
+1. A hammock ([Amazon link](https://www.amazon.it/BAKAJI-Brasiliana-Salvaspazio-Multicolore-Resistente/dp/B0CVBJSF46/))
 2. Fancy noise-cancelling headphones
 3. A coffee machine that grinds beans, to replace the standard capsule ones
 4. A jar of 365 memories and thoughts, one per day
@@ -22,7 +22,7 @@ So let’s make a living list, where I ask everyone once and for all (including 
 
 For ~20 years, my sister and I consistently failed to buy a present for my father that he’d actually appreciate. At some point we had a theory that he would intentionally not use gloves or whatever we bought him, just out of spite, to thwart our attempts to find a gift that he’d use.
 
-But after 20 years, we were struck by genius (I think the idea came from asking a uni friend the “best gift” question) and managed to get a gift he loves, which is... **a hammock**. Highly recommend. It’s a nice thing to use in summer to read books or sleep or whatever, and there are very cheap self-standing ones you can find on Amazon for like 90 euros.
+But after 20 years, we were struck by genius (I think the idea came from asking a uni friend the “best gift” question) and managed to get a gift he loves, which is... **a hammock**. Highly recommend. It’s a nice thing to use in summer to read books or sleep or whatever, and there are very cheap self-standing ones you can find on Amazon for like 60 euros.
 
 Then my sister perfected her skills, became super rich, and was able to buy him **fancy noise-cancelling headphones**, which he really loved. I personally still don’t understand what the big deal is with fancy headphones, as they’re not that much better than the Amazon Basics earbuds. But I just remembered that I also gave my high school girlfriend some fairly fancy headphones, and she kept using them for years and seemed to love them. Definitely not as fancy as my father’s ones, but we were younger, so we had lower expectations.
 
@@ -65,7 +65,7 @@ It made that day so much happier. I still feel happy about it.
 
 Seeing the contributions is always extremely heartwarming. Someone I know who didn’t make much money, a PhD student living on ramen and barely able to afford rent, ended up donating a significant percentage of his monthly income. This year so many of my coworkers contributed so generously and left really kind messages.
 
-[Giving to effective charities](https://github.com/Recursing/donations) can be a somewhat lonely experience, as the people and animals you try to help are intentionally neglected individuals who don’t really have a way to reach out to thank you for not getting malaria or not spending their life in a cage.
+[Giving to effective charities](https://github.com/Recursing/donations) can be a somewhat lonely experience, as the people and animals you try to help are chosen precisely because they’re neglected, and don’t really have a way to reach out to thank you for not getting malaria or not spending their life in a cage.
 So you just send money, expecting that it’s going to save lives, and maybe you can see some cute stories or motivational videos. But doing a fundraiser together with other people is such a wholesome experience, and definitely the gift I’ve most appreciated. If we don’t all die because of AI this year, I hope it can continue.
 
 ## You
