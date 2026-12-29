@@ -5,24 +5,23 @@ Most presents you give or receive are useless, unwanted, things people already h
 
 So every few months I end up desperately asking people what’s the best gift they’ve ever given, received, or seen received by someone they care about; I think about it for a while, I choose something, and forget about it until the next gift-giving thing comes up a few months later.
 
-So let’s make a living list, where I ask everyone once and for all (including you, dear reader) for the best gifts you ever gave or got. I should also make a point of asking this to every person I know so I can populate this list accordingly.
+So let’s make a living list, where I ask everyone once and for all (including you, dear reader) for the best gifts you ever gave or got.
 
 ## The list so far
 
-1. A hammock ([Amazon link](https://www.amazon.it/BAKAJI-Brasiliana-Salvaspazio-Multicolore-Resistente/dp/B0CVBJSF46/))
-2. Fancy noise-cancelling headphones
-3. A coffee machine that grinds beans, to replace the standard capsule ones
-4. A jar of 365 memories and thoughts, one per day
+1. A jar of 365 memories and thoughts, one per day
+2. A hammock
+3. Fancy noise-cancelling headphones
+4. A coffee machine that grinds beans, to replace the standard capsule ones
 5. 12 jigsaw puzzles made of family pictures, one per month
-6. A vacation/escape room/experience together
-7. A donation to a fundraiser
-8. A book/book recommendation
+6. A donation to a fundraiser
+7. A book/book recommendation
 
 ## My father
 
 For ~20 years, my sister and I consistently failed to buy a present for my father that he’d actually appreciate. At some point we had a theory that he would intentionally not use gloves or whatever we bought him, just out of spite, to thwart our attempts to find a gift that he’d use.
 
-But after 20 years, we were struck by genius (I think the idea came from asking a uni friend the “best gift” question) and managed to get a gift he loves, which is... **a hammock**. Highly recommend. It’s a nice thing to use in summer to read books or sleep or whatever, and there are very cheap self-standing ones you can find on Amazon for like 60 euros. Seeing him use it one summer felt like winning.
+But after 20 years, we were struck by genius (I think the idea came from asking a uni friend the “best gift” question) and managed to get a gift he loves, which is... **a hammock**. Highly recommend. It’s a nice thing to use in summer to read books or sleep or whatever, and there are very cheap self-standing ones you can find [on Amazon](https://www.amazon.it/BAKAJI-Brasiliana-Salvaspazio-Multicolore-Resistente/dp/B0CVBJSF46/) for like 60 euros. Seeing him use it one summer felt like winning.
 
 Years later my sister perfected her skills, became super successful, and was able to buy him fancy noise-cancelling headphones, which he really loved. I personally still don’t understand what the big deal is with fancy headphones, as they’re not that much better than the Amazon Basics earbuds. But I just remembered that I also gave my high school girlfriend some fairly fancy headphones, and she kept using them for years and seemed to love them. Definitely not as fancy as my father’s ones, but we were younger, so we had lower expectations. In any case seems like a great gift idea.
 
@@ -37,10 +36,6 @@ These were printed and cut into little strips, and we put all those strips into 
 So far that’s probably the best present I’ve ever seen anyone make.
 
 This year our first idea was to give her a calendar with pictures of us, one per month. But then we turned it into jigsaw puzzles: you can easily order ones made of your own pictures online (ChatGPT found me like 5 options with same-week delivery in Italy; I imagine you can find plenty wherever you are). Now she has 12 puzzles, one per month, with pictures of her and/or her grandchildren. It’s super cute, and hopefully will give her some company.
-
-## Other people
-
-Someone recently mentioned a vacation with someone close to them, or an escape room together.
 
 ## Me
 
