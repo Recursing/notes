@@ -22,11 +22,11 @@ So let’s make a living list, where I ask everyone once and for all (including 
 
 For ~20 years, my sister and I consistently failed to buy a present for my father that he’d actually appreciate. At some point we had a theory that he would intentionally not use gloves or whatever we bought him, just out of spite, to thwart our attempts to find a gift that he’d use.
 
-But after 20 years, we were struck by genius (I think the idea came from asking a uni friend the “best gift” question) and managed to get a gift he loves, which is... **a hammock**. Highly recommend. It’s a nice thing to use in summer to read books or sleep or whatever, and there are very cheap self-standing ones you can find on Amazon for like 60 euros.
+But after 20 years, we were struck by genius (I think the idea came from asking a uni friend the “best gift” question) and managed to get a gift he loves, which is... **a hammock**. Highly recommend. It’s a nice thing to use in summer to read books or sleep or whatever, and there are very cheap self-standing ones you can find on Amazon for like 60 euros. Seeing him use it one summer felt like winning.
 
-Then my sister perfected her skills, became super rich, and was able to buy him **fancy noise-cancelling headphones**, which he really loved. I personally still don’t understand what the big deal is with fancy headphones, as they’re not that much better than the Amazon Basics earbuds. But I just remembered that I also gave my high school girlfriend some fairly fancy headphones, and she kept using them for years and seemed to love them. Definitely not as fancy as my father’s ones, but we were younger, so we had lower expectations.
+Years later my sister perfected her skills, became super successful, and was able to buy him fancy noise-cancelling headphones, which he really loved. I personally still don’t understand what the big deal is with fancy headphones, as they’re not that much better than the Amazon Basics earbuds. But I just remembered that I also gave my high school girlfriend some fairly fancy headphones, and she kept using them for years and seemed to love them. Definitely not as fancy as my father’s ones, but we were younger, so we had lower expectations. In any case seems like a great gift idea.
 
-And **a coffee machine that grinds beans**. He likes this so much more than the previous Nespresso-like one. It’s more environmentally friendly and less annoying, as you don’t have to have all these capsules around. Also, he loves the smell etc.
+And [a coffee machine that grinds beans](https://www.delonghi.com/it-it/p/ECAM222.20.B.html). He likes this so much more than the previous Nespresso-like one. It’s more environmentally friendly and less annoying, as you don’t have to have all these capsules around. Also, he loves the smell etc. He uses it every day, but he’s not a coffee snob or anything so I’m sure there’s better ones.
 
 ## My grandmother
 
@@ -70,5 +70,8 @@ So you just send money, expecting that it’s going to save lives, and maybe you
 
 ## You
 
-Please let me know the very best gifts you know about! Not what you expect people to like or vaguely like or the least bad one you got this Christmas, but stuff that you or others actually loved, ideally for months or years. You can [leave a comment here](https://github.com/Recursing/notes/issues/5), let me know on Slack, on the EA Forum, or at https://t.me/Recursing, so I can add them to this list.
+Please let me know the very best gifts you made, got, or saw! Not what you expect people to like, or vaguely liked, or think people might have liked, or the least bad ones you got this Christmas. But stuff that you or others actually loved, ideally for months or years. You can [leave a comment here](https://github.com/Recursing/notes/issues/5), let me know on Slack, on the EA Forum, or at https://t.me/Recursing, and I'll add them to this list (or ask your favorite agent to open a PR for this post).
 
+I remember feeling amazed as a kid when I realized that if I give someone an apple, I don’t have the apple anymore, and I just shift the number of apples around. But if I send someone a video, a game, or a movie (memes weren't the thing back then), I also keep my copy, and I can send it to however many more people.
+It felt so magical, like getting something for free out of nothing (I didn’t get that feeling again until I learned about [comparative advantage](https://en.wikipedia.org/wiki/Comparative_advantage) like 12 years later).
+So in that spirit, hopefully this post can be a nice gift to you.
