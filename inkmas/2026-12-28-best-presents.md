@@ -1,4 +1,4 @@
-# Living list of best presents
+# Gifts someone actually loved
 
 Every birthday/Christmas/occasion, you ~~have to~~ get to give presents to people, and it’s always hard and [annoying and inefficient](https://slatestarcodex.com/2019/12/24/acc-should-you-have-a-merry-christmas/).
 Most presents you give or receive are useless, unwanted, things people already have or don’t use or don’t care about. Most people I know don’t appreciate most gifts all that much.
