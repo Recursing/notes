@@ -53,6 +53,9 @@ Okay, so the puzzle input is big, so I cannot just get all the possible groups o
 
 Let’s get my grid as a map from coordinates to characters, a trick I remember from the good old days. I might have found it on reddit in 2021. Finding the right data structures used to always be the trick to make everything easy.
 
+<details>
+<summary>Code: turning the input into a grid</summary>
+
 ```python
 grid = {
     (row, col): char
@@ -62,11 +65,16 @@ grid = {
 maxx, maxy = max(grid) # bottom right corner
 ```
 
+</details>
+
 I don’t even remember where the `=` or `#` is on this keyboard anymore.
 
 I’m thinking about whether the idea above is efficient enough, because for every character it’s going to check all the ones on the same line, and then go down and check all the things vertically. Feels like it should be borderline. I mean, there are a million more efficient ways to do it, but for now let’s do it the slow way.
 
 No, I now realize, I don’t need to go down indefinitely. I’m checking for squares, so that’s easy, I just need to check possible sides. I thought I was looking for rectangles or something.
+
+<details>
+<summary>Code: first attempt, true or false</summary>
 
 ```python
 def is_top_left_of_square(row, col):
@@ -75,7 +83,12 @@ def is_top_left_of_square(row, col):
     ...
 ```
 
+</details>
+
 Oh, but one can be the top left of many squares, so this shouldn’t be a boolean.[^boolean] I need to return a number, not whether it’s true or false. So for the coordinates to check I add the side to the row, I add it to the column, or I add it to both, and check if they’re all `#`. And yeah, I was worried that a line of `#` would count, but that wouldn’t make sense. The question about that didn’t make sense at all, I was still thinking about rectangles.
+
+<details>
+<summary>Code: part 1, with a bug in it</summary>
 
 ```python
 def top_left_of_squares(row, col):
@@ -92,6 +105,8 @@ def top_left_of_squares(row, col):
             squares += 1
     return squares
 ```
+
+</details>
 
 I now just changed “s” to “side” when cleaning up this post with Ctrl+D. I remember when a coworker showed me how to do this, and how to change all “words” with Ctrl+Shift+L. I remember learning vim before that. I haven’t done any of this for a year. I don’t think I ever will again. Even above, it would have been faster and better to ask Claude to clean up the variable names.
 
@@ -111,12 +126,17 @@ Rotating 90 degrees is annoying, so we’ll just find the delta coordinates, the
 
 If one of x or y is 0, I’m just going horizontally or vertically. So I can just consider it as a normal thing, and only reject when both are 0, because then the square becomes a point and it doesn’t count. This is what’s going through my mind right now.
 
+<details>
+<summary>Code: trying every dx and dy</summary>
+
 ```python
 for dx in range(0, maxx + 1 - col):
     for dy in range(0, maxy + 1 - row):
         if dx == dy == 0:
             continue
 ```
+
+</details>
 
 Let’s see, if from the first square I go right by 2 and down by 1, then for the other side I would want to go left by 1 and down by 2.
 
@@ -125,6 +145,9 @@ Let’s see, if from the first square I go right by 2 and down by 1, then for th
 So the dx becomes the new dy, and the new dx is negative dy. So I have 2 points, and now I need to add both to get the diagonal thing (sum of both distances). And if all of those are equal to `#`, then we have a square.
 
 ![Follow one side, then the other: right 2, down 1, down 2, left 1. In total that’s right 1 and down 3 to the last corner](sum-of-sides.webp)
+
+<details>
+<summary>Code: checking the other three corners</summary>
 
 ```python
 if (
@@ -136,14 +159,21 @@ if (
     squares += 1
 ```
 
+</details>
+
 And then I can just ask Claude if it’s correct or if there are bugs.
 
 Yeah, and now it found a non-trivial bug, and that’s interesting. It would have taken me a bunch of time to find it. And I’m like, would that have been fun? Is finding that non-trivial bug what I would have enjoyed, as it would have required some thinking? Or is it not?
+
+<details>
+<summary>Code: the fix, as upright squares were counted twice</summary>
 
 ```python
 for dx in range(1, maxx + 1 - col):  # not 0, or upright squares count twice
     for dy in range(maxy + 1 - row):
 ```
+
+</details>
 
 I was getting excited that maybe I can use Claude in an enjoyable way after all. Like, I can ask it to lint and format and fix the input parsing and make me visualizations and whatnot, while I only focus on finding the ideas or whatever I like, and then Claude will do the boring twiddling with details that make the idea work. All the annoying “there should be a minus here, not a plus”, or the off-by-one errors, or a missed character, or typing dy instead of dx or whatever. All that faff. Maybe I could just think of the idea, which is fun.
 
