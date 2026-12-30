@@ -74,7 +74,7 @@ I’m thinking about whether the idea above is efficient enough, because for eve
 No, I now realize, I don’t need to go down indefinitely. I’m checking for squares, so that’s easy, I just need to check possible sides. I thought I was looking for rectangles or something.
 
 <details>
-<summary>Code: first attempt, true or false</summary>
+<summary>Code</summary>
 
 ```python
 def is_top_left_of_square(row, col):
@@ -88,7 +88,7 @@ def is_top_left_of_square(row, col):
 Oh, but one can be the top left of many squares, so this shouldn’t be a boolean.[^boolean] I need to return a number, not whether it’s true or false. So for the coordinates to check I add the side to the row, I add it to the column, or I add it to both, and check if they’re all `#`. And yeah, I was worried that a line of `#` would count, but that wouldn’t make sense. The question about that didn’t make sense at all, I was still thinking about rectangles.
 
 <details>
-<summary>Code: part 1, with a bug in it</summary>
+<summary>Code: part 1</summary>
 
 ```python
 def top_left_of_squares(row, col):
@@ -166,7 +166,7 @@ And then I can just ask Claude if it’s correct or if there are bugs.
 Yeah, and now it found a non-trivial bug, and that’s interesting. It would have taken me a bunch of time to find it. And I’m like, would that have been fun? Is finding that non-trivial bug what I would have enjoyed, as it would have required some thinking? Or is it not?
 
 <details>
-<summary>Code: the fix, as upright squares were counted twice</summary>
+<summary>Code: the fix</summary>
 
 ```python
 for dx in range(1, maxx + 1 - col):  # not 0, or upright squares count twice
@@ -185,7 +185,7 @@ Maybe I can keep the fun via these games, the problem solving, and just remove t
 
 I guess even if I can’t, it’s worth it to at least try.
 
-Has AI been more of a bicycle or a teleporter for you? You can [leave a comment here](https://github.com/Recursing/notes/issues/6) or let me know on Slack!
+If you want, feel free to [comment here](https://github.com/Recursing/notes/issues/6).
 
 [^imo]: The [International Mathematical Olympiad](https://www.imo-official.org/), the hardest and most prestigious maths competition for high school students: six problems over two days. AI systems first reached a [gold-medal score](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/) in July 2025, solving five out of six, and several [reported perfect scores](https://thesun.my/business/ai-aces-top-maths-contest-with-perfect-score/) in July 2026.
 
