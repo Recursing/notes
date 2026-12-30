@@ -46,11 +46,11 @@ But I think the best gift I ever got has been support my birthday fundraisers ([
 
 This year, on my birthday, two people reached out and asked me where the fundraiser was, which was such a lovely feeling to wake up to.
 
-![Birthday message in Italian with a gift-wrapped cat sticker](image.png)
+![Birthday message in Italian with a gift-wrapped cat sticker](image.webp)
 
 *“Which charity do you want a donation to go to?”*
 
-![Birthday message in Italian](image-1.png)
+![Birthday message in Italian](image-1.webp)
 
 *“Happy birthday 🎉🎂🎈🎊 Do I choose where the donation goes, or do you have a list?”*
 

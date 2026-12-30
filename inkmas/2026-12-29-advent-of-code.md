@@ -18,7 +18,7 @@ I think most people don’t realize or don’t internalize how crazy it is that 
 | [10 most-studied open problems](https://defensesindepth.bio/mathocalypse-tracker/)[^tracker] | 10 | 7 | **70%** |
 | [100 most-studied open problems](https://defensesindepth.bio/mathocalypse-tracker/)[^tracker] | 100 | 46 | **46%** |
 | [300 most-studied open problems](https://defensesindepth.bio/quantifying-the-mathocalypse/)[^top300] | 300 | ~113 | **~38%** |
-| [Hilbert’s problems](https://en.wikipedia.org/wiki/Hilbert%27s_problems) (1900)[^hilbert] | 3 | 0, but 2 partly | **0%** |
+| [Hilbert’s problems](https://en.wikipedia.org/wiki/Hilbert%27s_problems) (1900), counted by parts[^hilbert] | 6 | 1–3 | **17–50%** |
 | [Landau’s problems](https://en.wikipedia.org/wiki/Landau%27s_problems) on prime numbers (1912) | 4 | 0 | **0%** |
 | [Erdős problems](https://www.erdosproblems.com/) with a prize of $500 or more[^erdos] | 31 | 12 | **39%** |
 | [Smale’s problems](https://en.wikipedia.org/wiki/Smale%27s_problems) (1998)[^smale] | 15 | 4 | **27%** |
@@ -31,7 +31,7 @@ I think most people don’t realize or don’t internalize how crazy it is that 
 
 And this whole thing feels so weird. Coding used to be something that I loved. I got to solve really hard problems and think very hard, and I really miss and mourn that. I’ve been missing that since at least January. And it’s never coming back. It’s never going to be economically useful.
 
-![SMBC comic “Reactions”](image-2.png)
+![SMBC comic “Reactions”](image-2.webp)
 
 _[smbc-comics.com/comic/reactions](https://www.smbc-comics.com/comic/reactions)_
 
@@ -45,7 +45,7 @@ Here’s [day 3](https://adventofcode.com/2026/day/3):
 
 So I have a grid of characters that can be either a `#` or a `.`, and for part 1 we need to find how many squares can be made with the `#`.
 
-![Example maps from part 1, with the corners of squares highlighted](image-3.png)
+![Example maps from part 1, with the corners of squares highlighted](image-3.webp)
 
 Basically, 4 `#` form a square if… how do I define it formally? They’re going to have some _x_ and _y_ coordinates, and all 4 coordinate pairs need to have just 2 _x_’s and just 2 _y_’s. I think that’s sufficient and necessary. But yeah, let’s start writing code. I’ll just whip up some Python like in the good old days, paste my input grid, and see how big the puzzle input is.
 
@@ -101,7 +101,7 @@ Btw, can you find the bug above? I asked Claude, and it found it immediately. Fi
 
 For part 2 they allow rotated squares.
 
-![Example maps from part 2, with rotated squares](image-4.png)
+![Example maps from part 2, with rotated squares](image-4.webp)
 
 I think it still makes sense to start with the top left thing, but then we don’t clearly have a top left one, e.g. think of a diamond. So I guess we start with the topmost one. Is there always going to be a top one? In the only case where there are two topmost ones (there cannot be three, of course), we can do the normal square thing above.
 
@@ -120,11 +120,11 @@ for dx in range(0, maxx + 1 - col):
 
 Let’s see, if from the first square I go right by 2 and down by 1, then for the other side I would want to go left by 1 and down by 2.
 
-![Go right 2 and down 1 to the second corner, then turn that 90 degrees into down 2 and left 1 for the third](rotated-side.png)
+![Go right 2 and down 1 to the second corner, then turn that 90 degrees into down 2 and left 1 for the third](rotated-side.webp)
 
 So the dx becomes the new dy, and the new dx is negative dy. So I have 2 points, and now I need to add both to get the diagonal thing (sum of both distances). And if all of those are equal to `#`, then we have a square.
 
-![Follow one side, then the other: right 2, down 1, down 2, left 1. In total that’s right 1 and down 3 to the last corner](sum-of-sides.png)
+![Follow one side, then the other: right 2, down 1, down 2, left 1. In total that’s right 1 and down 3 to the last corner](sum-of-sides.webp)
 
 ```python
 if (
@@ -155,6 +155,8 @@ Maybe I can keep the fun via these games, the problem solving, and just remove t
 
 I guess even if I can’t, it’s worth it to at least try.
 
+Has AI been more of a bicycle or a teleporter for you? You can [leave a comment here](https://github.com/Recursing/notes/issues/6) or let me know on Slack!
+
 [^imo]: The [International Mathematical Olympiad](https://www.imo-official.org/), the hardest and most prestigious maths competition for high school students: six problems over two days. AI systems first reached a [gold-medal score](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/) in July 2025, solving five out of six, and several [reported perfect scores](https://thesun.my/business/ai-aces-top-maths-contest-with-perfect-score/) in July 2026.
 
 [^boolean]: A value that can only be true or false.
@@ -163,7 +165,7 @@ I guess even if I can’t, it’s worth it to at least try.
 
 [^top300]: Slopped count: the 95 that Binder counted up to December 2, minus 7 solved by humans without AI, plus 14 that his tracker has added since, plus 11 lower in the ranking that Claude agents found and tried to refute. Several fell together, for example as consequences of the abc conjecture.
 
-[^hilbert]: Out of 23, counting only the ones that were clearly stated and still open: 8, 12, and 16. [Problem 8](https://en.wikipedia.org/wiki/Hilbert%27s_eighth_problem) is really three problems: the Riemann hypothesis, which was proved in November 2026, Goldbach and twin primes, which are still open, and extending the results on primes to other number systems. OpenAI also has a proof about the limit cycles in problem 16, which only settles part of it.
+[^hilbert]: Out of 23, counting only the ones that were clearly stated and still open (8, 12, and 16), split into their parts. Solved: the Riemann hypothesis, from [problem 8](https://en.wikipedia.org/wiki/Hilbert%27s_eighth_problem). Arguably solved: extending the results on primes to other number systems (also problem 8), as OpenAI has a proof of the Riemann hypothesis for those too, and limit cycles (problem 16), where OpenAI proved there’s a bound but not what it is. Still open: Goldbach and twin primes (problem 8), problem 12, and the curves half of problem 16. No problem is solved in full, so counting whole problems would give 0 out of 3.
 
 [^erdos]: Prizes in US dollars, including the $5,000 one on arithmetic progressions. The [community database](https://github.com/teorth/erdosproblems) still lists some of these as open, because no human has digested the proofs yet.
 
