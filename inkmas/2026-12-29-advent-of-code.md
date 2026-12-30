@@ -1,5 +1,3 @@
-_Disclaimer: this is a lazypost, please skip this and read another random one instead_
-
 # The last Advent of Code
 
 I’m going to solve a bunch of [Advent of Code](https://adventofcode.com/2026) problems. For those who don’t know, Advent of Code used to be a cute tradition of solving some wholesome programming puzzles every year. It used to be fun and challenging: I remember spending hours if not days on some tough problems, and being proud of some of [my solutions](https://github.com/Recursing/Advent-of-Code/tree/main) (I still remember [this one](https://github.com/Recursing/Advent-of-Code-2020/blob/HEAD/python/day20.py) 6 years later), or amazed at those of some of my friends, coworkers, or reddit geniuses.
@@ -95,7 +93,7 @@ def top_left_of_squares(row, col):
     return squares
 ```
 
-I now just changed “s” to “side” when cleaning up this post with Ctrl+D. I remember when a coworker showed me how to do this, and how to change all “words” with Ctrl+L. I remember learning vim before that. I haven’t done any of this for a year. I don’t think I ever will again. Even above, it would have been faster and better to ask Claude to clean up the variable names.
+I now just changed “s” to “side” when cleaning up this post with Ctrl+D. I remember when a coworker showed me how to do this, and how to change all “words” with Ctrl+Shift+L. I remember learning vim before that. I haven’t done any of this for a year. I don’t think I ever will again. Even above, it would have been faster and better to ask Claude to clean up the variable names.
 
 Btw, can you find the bug above? I asked Claude, and it found it immediately. Finding that bug or learning to write code without it in the first place is not an experience or a skill I particularly care about or miss. Maybe this can actually be fun, I still get to think of how to solve it, and Claude does the boring and annoying debugging for typos. Maybe Claude can be my bicycle for this nice walk instead of my teleporter after all, wouldn’t it be nice?
 
