@@ -2,79 +2,116 @@ _Disclaimer: this is a lazypost, please skip this and read another random one in
 
 # The last Advent of Code
 
-I’m going to solve a bunch of [Advent of Code](https://adventofcode.com/2026) problems. When starting this I thought these would be the last Advent of Code problems I’ll probably ever get to solve, or that it will ever make sense to solve, as I don’t think solving coding problems will be seen as a decent way to train my thinking next year, if there’ll be a next year.
+I’m going to solve a bunch of [Advent of Code](https://adventofcode.com/2026) problems. For those who don’t know, Advent of Code used to be a cute tradition of solving some wholesome programming puzzles every year. It used to be fun and challenging: I remember spending hours if not days on some tough problems, and being proud of some of [my solutions](https://github.com/Recursing/Advent-of-Code/tree/main) (I still remember [this one](https://github.com/Recursing/Advent-of-Code-2020/blob/HEAD/python/day20.py) 6 years later), or amazed at those of some of my friends, coworkers, or reddit geniuses.
 
-I remember when I wrote my first meaningful program, solving a Sudoku, in 2011 or so. It felt so powerful. It didn’t feel so much like a bicycle for the mind, as they say, as like a forklift. It could solve Sudokus in milliseconds, and it would take so much effort and be so error-prone to do it by hand. I remember spending 1 hour because I used a single equal instead of a double equal in a line. It took me so long to debug, and I was so proud when it got done.
+When starting this I thought it would be the last Advent of Code problem I’d do, as I thought by next year solving coding problems would be even further from what I want to train, if there’d even be a next year, but now I’m not so sure.
 
-The progress in AI has been absurd in the past 2 years. I think people downplay with hindsight how absurd it’s been since Opus 4.5 came out. That’s the clear moment when it started being better than me at solving coding problems. And coding problems are somewhat general: there’s a lot of thinking involved, and it’s not just pre-training things.
+I remember when I wrote my first vaguely meaningful program, a Sudoku solver. I was 15 or so. It felt so powerful. It didn’t feel so much like a bicycle for the mind, as they say, it was more like getting a forklift. It could solve Sudokus in milliseconds that would take me so much effort and be so error-prone to do, and it would do it error-free. I remember spending hours trying to debug a mistaken `=` instead of a `==` in a backtracking check. I was so proud when it worked, even though there were millions of much better ones available.
 
-But that was 2025. Now it doesn’t just solve problems from the IMO, an insanely hard mathematics competition which requires extreme intelligence, but it solves research mathematics, and then claims to have solved some of the Millennium Problems. Even among the most bullish people, who have extremely short timelines, none of them expected more than one Millennium Problem to be solved. They were all like, oh, maybe one. Maybe it’s going to be Navier–Stokes or Riemann. But nobody guessed both, and the third one. And massive progress on like half of the most important open problems in mathematics.
+AI progress has been absurdly fast in the past 2 years. I think hindsight downplays how absurd it’s been since Opus 4.5 came out in November 2025. That’s the clear moment when it became better than me at solving coding problems. Now I could just ask for a forklift, and the experience of working hard to shape one died forever.
 
-And it’s weird, because coding used to be something that I liked. I got to solve very hard problems and think hard, and I miss that. I’ve been missing that since at least January. And it’s never coming back. It’s never going to be economically useful.
+I think most people don’t realize or don’t internalize how crazy it is that a few months later AI could just solve problems from the IMO,[^imo] an insanely hard mathematics competition which requires a ton of creativity and raw intelligence, and a few months later it solved research mathematics at the level of top mathematicians, and now solved 3 (THREE!) of the six unsolved Millennium Problems. Even among the most bullish, extremely-short-timelines people, _nobody_ predicted more than one Millennium Problem to be solved. They were all like, oh, _maybe_ one. _Nobody_ expected between a third and half of the most important open problems in mathematics to be solved.
 
-But I still get to do it, at least for now. There’s still some enjoyment in getting some exercise, and getting to think about how to solve these problems.
+<details>
+<summary>Slopped table of the day: how many important open problems AI has solved in 2026</summary>
 
-So let’s solve day 3 of Advent of Code 2026.
+| List of problems | Open in Jan 2026 | Solved with AI by late Dec 2026 | % |
+| --- | ---: | ---: | ---: |
+| [10 most-studied open problems](https://defensesindepth.bio/mathocalypse-tracker/)[^tracker] | 10 | 7 | **70%** |
+| [100 most-studied open problems](https://defensesindepth.bio/mathocalypse-tracker/)[^tracker] | 100 | 46 | **46%** |
+| [300 most-studied open problems](https://defensesindepth.bio/quantifying-the-mathocalypse/)[^top300] | 300 | ~113 | **~38%** |
+| [Hilbert’s problems](https://en.wikipedia.org/wiki/Hilbert%27s_problems) (1900)[^hilbert] | 3 | 0, but 2 partly | **0%** |
+| [Landau’s problems](https://en.wikipedia.org/wiki/Landau%27s_problems) on prime numbers (1912) | 4 | 0 | **0%** |
+| [Erdős problems](https://www.erdosproblems.com/) with a prize of $500 or more[^erdos] | 31 | 12 | **39%** |
+| [Smale’s problems](https://en.wikipedia.org/wiki/Smale%27s_problems) (1998)[^smale] | 15 | 4 | **27%** |
+| [Simon’s problems](https://en.wikipedia.org/wiki/Simon_problems) in mathematical physics (2000)[^simon] | 11 | 5 | **45%** |
+| [Millennium Prize Problems](https://en.wikipedia.org/wiki/Millennium_Prize_Problems) (2000)[^millennium] | 6 | 3 | **50%** |
+| [Ben Green’s 100 open problems](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf) (2018)[^green] | 88 | 14 | **16%** |
+| [FrontierMath: Open Problems](https://epoch.ai/frontiermath/open-problems), “breakthrough” and “major advance” tiers[^frontier] | 9 | 3 | **33%** |
+
+</details>
+
+And this whole thing feels so weird. Coding used to be something that I loved. I got to solve really hard problems and think very hard, and I really miss and mourn that. I’ve been missing that since at least January. And it’s never coming back. It’s never going to be economically useful.
+
+![SMBC comic “Reactions”](image-2.png)
+
+_[smbc-comics.com/comic/reactions](https://www.smbc-comics.com/comic/reactions)_
+
+I’m sure that mathematicians are feeling something similar, if not more intense, right now. Their work was never about economic usefulness, so maybe they’ll keep proving things by hand that a machine can prove better in a second. Maybe it’s similar to Advent of Code or coding a Sudoku solver. Those were never economically useful tasks, but it feels sad and pointless to do them now that a machine can do them so much better and faster than I can.
+
+But maybe I can still find some enjoyment in getting some mental exercise, and that enjoyment can be stronger than the grief, so let’s solve day 3 of Advent of Code 2026 and see how it goes.
 
 ## Solving day 3
 
-So I have a grid of characters that can be either a hashtag or a dot, and I need to find how many squares can be made with the hashtags.
+Here’s [day 3](https://adventofcode.com/2026/day/3):
 
-Basically, 4 hashtags form a square if… how do I define it formally? They’re going to have some x and y coordinates, and all 4 coordinate pairs need to have just 2 x’s and just 2 y’s. I think that’s sufficient and necessary. I don’t know if 4 aligned would count as a square. But yeah, let’s start writing code. I’ll just bring up some Python, paste the thing, and see how big the puzzle input is.
+So I have a grid of characters that can be either a `#` or a `.`, and for part 1 we need to find how many squares can be made with the `#`.
 
-Okay, so the puzzle input is big, so I cannot just get all the possible groups of four. But I can easily check, for every hashtag, whether it’s the top left corner of a square, and then I’ll just count the number of top left corners.
+![Example maps from part 1, with the corners of squares highlighted](image-3.png)
+
+Basically, 4 `#` form a square if… how do I define it formally? They’re going to have some _x_ and _y_ coordinates, and all 4 coordinate pairs need to have just 2 _x_’s and just 2 _y_’s. I think that’s sufficient and necessary. But yeah, let’s start writing code. I’ll just whip up some Python like in the good old days, paste my input grid, and see how big the puzzle input is.
+
+Okay, so the puzzle input is big, so I cannot just get all the possible groups of four. But I can easily check, for every `#`, whether it’s the top left corner of a square, and then I’ll just count the number of top left corners for the number of squares.
+
+Let’s get my grid as a map from coordinates to characters, a trick I remember from the good old days. I might have found it on reddit in 2021. Finding the right data structures used to always be the trick to make everything easy.
 
 ```python
 grid = {
     (row, col): char
-    for row, rows in enumerate(s.splitlines())
-    for col, char in enumerate(rows)
+    for row, row_str in enumerate(input_text.splitlines())
+    for col, char in enumerate(row_str)
 }
-maxx, maxy = max(grid)
+maxx, maxy = max(grid) # bottom right corner
 ```
 
-I don’t even remember where the equal is on this keyboard.
+I don’t even remember where the `=` or `#` is on this keyboard anymore.
 
-I’m thinking about whether it’s efficient enough, because for every character it’s going to check all the ones on the same line, and then go down and check all the things vertically. Feels like it should be borderline. I mean, there are a million more efficient ways to do it, but for now let’s do it the slow way.
+I’m thinking about whether the idea above is efficient enough, because for every character it’s going to check all the ones on the same line, and then go down and check all the things vertically. Feels like it should be borderline. I mean, there are a million more efficient ways to do it, but for now let’s do it the slow way.
 
-No, I don’t need to go down indefinitely. I’m checking for perfect squares, so that’s easy, I just need to check the sides. I thought I was looking for rectangles or something.
+No, I now realize, I don’t need to go down indefinitely. I’m checking for squares, so that’s easy, I just need to check possible sides. I thought I was looking for rectangles or something.
 
 ```python
 def is_top_left_of_square(row, col):
     if grid[(row, col)] != "#":
         return False
-    return
+    ...
 ```
 
-Oh, but one can be the top left of many squares, so this shouldn’t be a boolean. I need to return a number, not whether it’s true or false. So I only add to the row, I only add to the column, or I add to both, and check if they’re all busy. And yeah, then a line wouldn’t make sense. The question about that didn’t make sense at all.
+Oh, but one can be the top left of many squares, so this shouldn’t be a boolean.[^boolean] I need to return a number, not whether it’s true or false. So for the coordinates to check I add the side to the row, I add it to the column, or I add it to both, and check if they’re all `#`. And yeah, I was worried that a line of `#` would count, but that wouldn’t make sense. The question about that didn’t make sense at all, I was still thinking about rectangles.
 
 ```python
 def top_left_of_squares(row, col):
     if grid[(row, col)] != "#":
         return 0
     squares = 0
-    for s in range(1, min(maxx + 1 - row, maxy + 1 - col)):
+    for side in range(1, min(maxx + 1 - row, maxy + 1 - col)):
         if (
-            grid[(row + s, col + s)]
-            == grid[(row, col + s)]
-            == grid[(row, col + s)]
+            grid[(row + side, col + side)]
+            == grid[(row, col + side)]
+            == grid[(row, col + side)]
             == "#"
         ):
             squares += 1
     return squares
 ```
 
-Can you find the bug?
+I now just changed “s” to “side” when cleaning up this post with Ctrl+D. I remember when a coworker showed me how to do this, and how to change all “words” with Ctrl+L. I remember learning vim before that. I haven’t done any of this for a year. I don’t think I ever will again. Even above, it would have been faster and better to ask Claude to clean up the variable names.
+
+Btw, can you find the bug above? I asked Claude, and it found it immediately. Finding that bug or learning to write code without it in the first place is not an experience or a skill I particularly care about or miss. Maybe this can actually be fun, I still get to think of how to solve it, and Claude does the boring and annoying debugging for typos. Maybe Claude can be my bicycle for this nice walk instead of my teleporter after all, wouldn’t it be nice?
 
 ## Part 2
 
-Okay, now they allow rotated squares. I think it still makes sense to start with the top left thing, but then we don’t clearly have a top left one, because think of a diamond. So I guess we start with the topmost one. Is there always going to be a top one? In the only case where there are two topmost ones (there cannot be three, of course), we do the normal square thing.
+For part 2 they allow rotated squares.
 
-So we check every other hashtag that’s to the bottom or to the right, we rotate it 90 degrees and check if there’s one there, and then we rotate 90 degrees again, and then we are happy.
+![Example maps from part 2, with rotated squares](image-4.png)
 
-Rotating 90 degrees is annoying, so we’ll just find the delta coordinates, the ones we called `s` previously. First we just added `s` and 0, and combinations of that. Now it’s going to be delta x and delta y. Then we swap them, and then we add both the swapped version and the normal version.
+I think it still makes sense to start with the top left thing, but then we don’t clearly have a top left one, e.g. think of a diamond. So I guess we start with the topmost one. Is there always going to be a top one? In the only case where there are two topmost ones (there cannot be three, of course), we can do the normal square thing above.
 
-If one of x and y is 0, I’m just going horizontally or vertically. So I can just consider it as a normal thing, and only reject when both are 0, because then it becomes a point and it’s not interesting. And yeah, this is what’s going through my mind right now.
+So we check every other `#` that’s to the bottom or to the right, we rotate the distance vector 90 degrees and check if there’s another `#` there, and then we rotate 90 degrees again and check, and if so we are happy and count the square.
+
+Rotating 90 degrees is annoying, so we’ll just find the delta coordinates, the ones we called `side` previously. First we just added `side` and 0, and combinations of that. Now it’s going to be delta x (`dx`) and delta y (`dy`). Then we swap them or something, and then we add both the swapped version and the normal version for the last point.
+
+If one of x or y is 0, I’m just going horizontally or vertically. So I can just consider it as a normal thing, and only reject when both are 0, because then the square becomes a point and it doesn’t count. This is what’s going through my mind right now.
 
 ```python
 for dx in range(0, maxx + 1 - col):
@@ -83,7 +120,13 @@ for dx in range(0, maxx + 1 - col):
             continue
 ```
 
-Let’s see, if from the first square I go right of 2 and down of 1, then for the other side I would want to go left of 1 and down of 2. So the dx becomes the new dy, and the new dx is negative dy. So I have 2 points, and now I need to add both to get the diagonal thing. And if all of those are equal to the hashtag, then we have a square.
+Let’s see, if from the first square I go right by 2 and down by 1, then for the other side I would want to go left by 1 and down by 2.
+
+![Go right 2 and down 1 to the second corner, then turn that 90 degrees into down 2 and left 1 for the third](rotated-side.png)
+
+So the dx becomes the new dy, and the new dx is negative dy. So I have 2 points, and now I need to add both to get the diagonal thing (sum of both distances). And if all of those are equal to `#`, then we have a square.
+
+![Follow one side, then the other: right 2, down 1, down 2, left 1. In total that’s right 1 and down 3 to the last corner](sum-of-sides.png)
 
 ```python
 if (
@@ -95,21 +138,43 @@ if (
     squares += 1
 ```
 
-And then I can just ask you if it’s correct.
+And then I can just ask Claude if it’s correct or if there are bugs.
 
-Yeah, and then it found a non-trivial bug, and that’s interesting. It would have taken me a bunch of time to find it. And I’m like, is this fun? Is finding that non-trivial bug what I would have enjoyed? Or is it not?
+Yeah, and now it found a non-trivial bug, and that’s interesting. It would have taken me a bunch of time to find it. And I’m like, would that have been fun? Is finding that non-trivial bug what I would have enjoyed, as it would have required some thinking? Or is it not?
 
 ```python
 for dx in range(1, maxx + 1 - col):  # not 0, or upright squares count twice
     for dy in range(maxy + 1 - row):
 ```
 
-I was thinking maybe I can use Claude in an enjoyable way. Like, I can ask it to lint and format and fix the input and whatnot, and only focus on finding the idea, and then it will twiddle with things to make the idea work. All the annoying “there should be a plus, there should be a minus”, or the off-by-one errors, or a missed character or whatever. All that faff. Maybe I can just think of the idea.
+I was getting excited that maybe I can use Claude in an enjoyable way after all. Like, I can ask it to lint and format and fix the input parsing and make me visualizations and whatnot, while I only focus on finding the ideas or whatever I like, and then Claude will do the boring twiddling with details that make the idea work. All the annoying “there should be a minus here, not a plus”, or the off-by-one errors, or a missed character, or typing dy instead of dx or whatever. All that faff. Maybe I could just think of the idea, which is fun.
 
-But now I realize that maybe hunting for the bug was a useful exercise, to have more rigorous thinking, think of corner cases, and find a better structure for things. I don’t know if I want to defer checking if things are correct.
+But now I realize that maybe hunting for this bug would have been a useful exercise, to have more rigorous thinking, think of corner cases, and find a better structure for things in the first place. I don’t know if I want to defer this. Has the bicycle become a teleporter? I’d say an e-bike at the very least?
 
-I think this was a somewhat useful, interesting exercise. I think I got some value out of it. I still think it’s sad, extremely sad, and I’m going to miss the time when machines weren’t able to do this and I could enjoy the effort of finding the solution. Now it’s trivialized by the fact that I can tell my computer to solve this, and it’s going to solve it in a way that’s way better than anything I could have come up with.
+In any case I think this was a somewhat useful, interesting exercise. I think I got some value out of it. I’m still grieving my old job. I loved coding so much. I loved writing Python more than half of my friends. I’m going to miss it.
 
-But maybe I can keep the fun and the exercise, the puzzle and the problem solving, and just remove the annoyance. And maybe with AI I can figure out a way to make it even more interesting.
+Maybe I can keep the fun via these games, the problem solving, and just remove the annoyances, using it as a bicycle. And maybe with AI I can figure out a way to make it even more interesting: it can configure the exact difficulty level I most enjoy today and push me to solve things myself.
 
-And I guess even if I can’t, it’s worth it to at least try.
+I guess even if I can’t, it’s worth it to at least try.
+
+[^imo]: The [International Mathematical Olympiad](https://www.imo-official.org/), the hardest and most prestigious maths competition for high school students: six problems over two days. AI systems first reached a [gold-medal score](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/) in July 2025, solving five out of six, and several [reported perfect scores](https://thesun.my/business/ai-aces-top-maths-contest-with-perfect-score/) in July 2026.
+
+[^boolean]: A value that can only be true or false.
+
+[^tracker]: Damon Binder’s tracker, last checked on December 26. It ranks problems by how many papers from 1996 to 2025 mention them. It lists 47 as solved, one of them by a human without AI. In this whole table, “solved” means that there’s a public proof or disproof and I found no credible dispute. Many are checked by computer in Lean, but most haven’t been peer reviewed or digested by human experts yet.
+
+[^top300]: Slopped count: the 95 that Binder counted up to December 2, minus 7 solved by humans without AI, plus 14 that his tracker has added since, plus 11 lower in the ranking that Claude agents found and tried to refute. Several fell together, for example as consequences of the abc conjecture.
+
+[^hilbert]: Out of 23, counting only the ones that were clearly stated and still open: 8, 12, and 16. [Problem 8](https://en.wikipedia.org/wiki/Hilbert%27s_eighth_problem) is really three problems: the Riemann hypothesis, which was proved in November 2026, Goldbach and twin primes, which are still open, and extending the results on primes to other number systems. OpenAI also has a proof about the limit cycles in problem 16, which only settles part of it.
+
+[^erdos]: Prizes in US dollars, including the $5,000 one on arithmetic progressions. The [community database](https://github.com/teorth/erdosproblems) still lists some of these as open, because no human has digested the proofs yet.
+
+[^simon]: Barry Simon’s list of 15. Mostly preprints that haven’t been peer reviewed.
+
+[^green]: Another three were solved by humans without AI, or without saying whether they used AI.
+
+[^millennium]: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer. Officially still zero out of six, as the Clay Institute waits at least two years after publication. The seventh, the Poincaré conjecture, was solved by Perelman in the 2000s.
+
+[^smale]: Out of 18, counting the 15 that weren’t fully resolved before 2026. The four are the Riemann hypothesis, strongly polynomial linear programming, Navier–Stokes, and the Jacobian conjecture (still open in two dimensions).
+
+[^frontier]: Problems were added to this list during 2026, so not all of them were on it in January. Includes problems solved by humans working with AI.
