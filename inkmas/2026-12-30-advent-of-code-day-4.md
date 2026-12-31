@@ -2,25 +2,25 @@
 
 This is a lazy post, and I’m just going to solve [day 4](https://adventofcode.com/2026/day/4) as we did [day 3 yesterday](2026-12-29-advent-of-code.md). It’s 11:30, and I need to finish and publish by midnight, so maybe read another post instead.
 
-When choosing the topic for this post, I wanted to check that day 4 would be quick enough that I’d be able to post by midnigh, thankfully I can ask the Claude Chrome extension to figure out how long it took friends of mine to solve it.
+When choosing the topic for this post, I wanted to check that day 4 would be quick enough that I’d be able to post by midnight, thankfully I can ask the Claude Chrome extension to figure out how long it took friends to solve it.
 
 ![Claude’s answer to “How long did it take other people here to solve day 4?”: all five people took under 5 minutes from part 1 to part 2, but nobody’s actual solving time is visible](day-4-times.webp)
 
-Spoiler: turns out I was wrong!
+Spoiler: turns out I was wrong! It took me way longer than expected.
 
 ## Part 1
 
-Okay, so I’m reading through the text, and I have a bunch of lines. Every line is a barcode, and barcodes are ordered lists of 6 colors: ROYGBV. They removed indigo. That’s great, it’s never really been a color.
+Okay, so I’m reading through the text, and I have a bunch of lines. Every line is a “barcode”, an ordered list of 6 colors: ROYGBV. They removed indigo. That’s great, [it’s never really been a color](https://blog.xkcd.com/2010/05/03/color-survey-results/).
 
-Some lines have missing things, which are labeled as question marks, and can be any color at all. And there seems to be some compression involved: if you send some instructions, which are sequences of colors, they get repeated indefinitely. We just need to figure out how long the shortest instruction is for each line.
+Some lines have missing things, labeled as question marks, which can be any color at all. And there seems to be some compression involved: if you send some instructions, which are sequences of colors, they get repeated indefinitely. We just need to figure out how long the shortest instruction is for each line.
 
-So I’m building the instruction one character at a time and then seeing if it’s fine, and otherwise I keep adding things to it. I don’t know how much I want to just give Claude the idea and then have it do all the work for me.
+So for now I’m building the instruction one character at a time and then seeing if it’s fine, and otherwise I keep adding things to it. I don’t know how much I want to just give Claude the idea and then have it do all the work for me, I guess that’s what we’re trying to find out by doing these things.
 
-And we got an error. I think there’s something completely wrong here. For example, take `RRG`. The first R fits, and the second R fits as well, so you get an instruction of length 1. But then this code will build `RG`, which obviously does not work.
+And we immediately got an error. I think there’s something completely wrong with my first approach. For example, take `RRG`. The first R fits, and the second R fits as well, so you get an instruction of length 1. But then this code will build `RG`, which obviously does not work.
 
-Okay, I think this is kind of failing. I’m finding it harder to solve it with Claude than I would to solve it without Claude, I think. I think I was used to just doing trial and error. And this whole solution is not going in a great direction, but whatever, we can fix it.
+Okay, I think this is kind of failing. I’m finding it harder to solve it with Claude than I would to solve it without Claude, I think. I’m not thinking deeply about the problem. I think I was used to just doing some trial and error and having the solution emerge. And this whole solution idea is not going in a great direction, but whatever, we can fix it.
 
-When the color matches, I think we need to check two cases. First, we try adding it again, even though we wouldn’t need to. Or we don’t. Going forward, one of the two cases should complain and stop, and the other case should be happy.
+Eventually I decided that when the color matches (`RR` with instruction prefix `R`) we can try either adding it or not (so that later `RRG` would be solvable with instruction prefix `RR`). Going forward, one of the two cases should complain and stop immediately, and the other case should be happy and continue.
 
 <details>
 <summary>Code: part 1</summary>
@@ -79,13 +79,13 @@ And part 1 was correct!
 
 ## Part 2
 
-For part 2, we need to join all the lines, as if they were a single line. So we need to optimize: my code didn’t finish the example in 25 seconds. Maybe we can go depth first instead of breadth first, or something like that. No, that doesn’t make any sense. Oh, maybe it does.
+For part 2, we need to join all the lines as if they were a single line, so the above “trying all potential instructions” would take way too long. Even the example wouldn’t have finished in a reasonable time.
 
-So I asked Claude to visualize the problem for me, to help me figure out the structure without giving me any hints at all:
+So I asked Claude to visualize the problem for me, to help me figure out the structure without giving hints:
 
-![An interactive tool drawn by Claude: a barcode with known and unknown colors, the instruction “rro” repeated underneath it, and a red cross wherever the two clash. 16 of 23 known colors clash](barcode-visualization.webp)
+![Animation of an interactive tool drawn by Claude: colors are added one at a time to an instruction, which repeats underneath the barcode, with a red cross wherever the two clash](barcode-visualization.webp)
 
-This is actually super helpful. For each potential length, each character of the instruction will need to match a bunch of things in the line. So I just need to check that they’re all the same.
+This was actually super nice and helpful, and didn’t feel like cheating. I was still thinking about the problem, but with an extra way to get an intuition for its structure. For each potential instruction length, each character of the instruction needs to match letters at a bunch of locations in the line, separated by that length. And I can easily and efficiently check that.
 
 <details>
 <summary>Code: part 2</summary>
@@ -118,12 +118,12 @@ def part2(line: str) -> int:
 
 </details>
 
-This is what it looks like on the demo data:
+On the demo data:
 
-![Animation drawn by Claude: the 70 colors of the example are cut into rows of 3, then 4, then 5, and so on. Columns with more than one color are marked in red, until at length 16 every column agrees and the rows squash into the instruction](day-4-demo.webp)
+![Animation drawn by Claude: for each pattern length, arrows jump that many places at a time along the 70 colors of the example, and stop at the first landing that has a different color. At length 16, every start only lands on one color](day-4-demo.webp)
 
-And on the real input, with 20,000 colors:
+And on the real input:
 
-![Animation drawn by Claude: as the pattern length grows from 1 to 1,590, the number of columns that clash climbs to about 1,500, while the colors look like noise. At 1,591 it drops to zero, and the colors line up into stripes, like a barcode](day-4-real-input.webp)
+![Animation drawn by Claude: the same jumps on the real input. Every length up to 1,590 lands on a different color at some point, and at 1,591 every start only lands on one color](day-4-real-input.webp)
 
-And that was it. I think what I learned from this is that there is a ton of value in having Claude build visualizations for things. Once I had the visualization, the solution was obvious.
+I think what I learned from this is that there is a ton of value in having Claude build visualizations for things. Once I had the visualization, the solution was obvious.
