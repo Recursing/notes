@@ -122,6 +122,8 @@ On the demo data:
 
 ![Animation drawn by Claude: for each pattern length, arrows jump that many places at a time along the 70 colors of the example, and stop at the first landing that has a different color. At length 16, every start only lands on one color](day-4-demo.webp)
 
+![Animation drawn by Claude: jumping 7 at a time along the barcode becomes walking down a column when the line is folded into rows of 7. Then every width from 1 to 16 is tried, and at 16 every column has a single color, so together they spell the pattern](day-4-grid.webp)
+
 And on the real input:
 
 ![Animation drawn by Claude: the same jumps on the real input. Every length up to 1,590 lands on a different color at some point, and at 1,591 every start only lands on one color](day-4-real-input.webp)
