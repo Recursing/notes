@@ -41,18 +41,15 @@ Whenever I felt an instinct to complain about something, I’d notice and fix th
 Several things:
 
 [^quotes]: Actual quotes:
-
     - “A pessimist sees the difficulty in every opportunity. An optimist sees the opportunity in every difficulty.” [Some guy before 1919](https://quoteinvestigator.com/2017/07/26/optimist/)
     - “The Winner sees an answer for every problem. The Loser sees a problem for every answer.” [Maybe football guy, probably not](https://www.azquotes.com/quote/606495)
-    - “The pessimist complains about the wind. The optimist expects it to change. The realist adjusts the sails.” [I don’t care anymore](.)
+    - “The pessimist complains about the wind. The optimist expects it to change. The realist adjusts the sails.” [I don’t care anymore](#complaining-about-complaining-about-complaining)
     - “The winner says, ‘It may be difficult, but it’s possible.’ The loser says, ‘It may be possible, but it’s too difficult.’”
     - [Jewish biblical commentary from 900 AD](https://adathshalom.org/rosh-hashanah-5783-rabbi-josh-weiner-adath-shalom-paris-massorti-haredi/):
-
       > They said to the lazy man, “Your rabbi is in the big city, go learn Torah from him.” He answered them and said, “I am afraid of the lion on the road” …\
       > They said to him, “Your rabbi is in town; get up and go to him.” He said to them, “I am afraid there is a lion in the streets.”\
       > They said to him, “But he lives right next door to you.” He said to them, “But the lion is outside.”\
       > They said to him, “Your rabbi is in this house.” He answered them, “And if I get up and find the door locked, I will have to walk back.”\
       > They said to him, “But it’s open…”\
       > In the end, when he doesn’t know what to answer, he says to them, “Whether the door is open or closed, I want to sleep a little longer…”
-
     - And the above is a commentary on [a line from 700 BC](https://www.biblegateway.com/passage/?search=Proverbs+26:13&version=KJV): “The slothful man saith, There is a lion in the way; a lion is in the streets.”
