@@ -33,10 +33,26 @@ I recently realized that I went way too far in that direction, in a way that was
 </details>
 
 Sometimes I’d see a flatmate complain about a dirty dish in the sink left by another flatmate. I was really puzzled by this as it seemed to me that moving the dish to the dishwasher would take less time and effort than complaining about it. I think that’s a perfect example of what my approach to complaints used to be.
+
 Whenever I felt an instinct to complain about something, I’d notice and fix the thing instead, or power through it like the cold when I was 15 or whatever. A virtuous person doesn’t complain about things, they fix things or power through them. As they say, a loser finds the problem with any solution, a winner finds the solution for every problem, and so on.[^quotes]
 
-So what made me change my mind?
+### So what made me change my mind?
 
-Several things, but it’s almost midnight so I’ll post them later. This time for real!
+Several things:
 
-[^quotes]: Slopped history: the famous version says that the winner sees an answer for every problem, while “the Loser sees a problem for every answer”. It’s one line of [a longer list](https://www.azquotes.com/quote/606495) of winners vs losers, including one about golfers who see the green and golfers who see the sand traps. The internet attributes it to the American football coach Vince Lombardi, but Claude couldn’t find a speech, book, or date for it. A more recent cousin says to stay away from negative people, because they have a problem for every solution. The internet attributes that one to Einstein, [who never said it](https://barrypopik.com/blog/negative_people_always_have): the oldest example found there is a tweet from 2010.
+[^quotes]: Actual quotes:
+
+    - “A pessimist sees the difficulty in every opportunity. An optimist sees the opportunity in every difficulty.” [Some guy before 1919](https://quoteinvestigator.com/2017/07/26/optimist/)
+    - “The Winner sees an answer for every problem. The Loser sees a problem for every answer.” [Maybe football guy, probably not](https://www.azquotes.com/quote/606495)
+    - “The pessimist complains about the wind. The optimist expects it to change. The realist adjusts the sails.” [I don’t care anymore](.)
+    - “The winner says, ‘It may be difficult, but it’s possible.’ The loser says, ‘It may be possible, but it’s too difficult.’”
+    - [Jewish biblical commentary from 900 AD](https://adathshalom.org/rosh-hashanah-5783-rabbi-josh-weiner-adath-shalom-paris-massorti-haredi/):
+
+      > They said to the lazy man, “Your rabbi is in the big city, go learn Torah from him.” He answered them and said, “I am afraid of the lion on the road” …\
+      > They said to him, “Your rabbi is in town; get up and go to him.” He said to them, “I am afraid there is a lion in the streets.”\
+      > They said to him, “But he lives right next door to you.” He said to them, “But the lion is outside.”\
+      > They said to him, “Your rabbi is in this house.” He answered them, “And if I get up and find the door locked, I will have to walk back.”\
+      > They said to him, “But it’s open…”\
+      > In the end, when he doesn’t know what to answer, he says to them, “Whether the door is open or closed, I want to sleep a little longer…”
+
+    - And the above is a commentary on [a line from 700 BC](https://www.biblegateway.com/passage/?search=Proverbs+26:13&version=KJV): “The slothful man saith, There is a lion in the way; a lion is in the streets.”
