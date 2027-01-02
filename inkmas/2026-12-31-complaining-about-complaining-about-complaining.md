@@ -1,5 +1,7 @@
 # Complaining about complaining about complaining
 
+> _“See it. **Say it.** Sorted.”_ - UK trains
+
 _Complaining is caring, and caring is good_
 
 TL;DR: complaining about something can be the first step to improving something. I used to see complaining as a moral failure, but I recently realized the error of my ways, and I’m actively trying to complain more, including with this post.
