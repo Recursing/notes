@@ -15,7 +15,7 @@ I recently realized that I went way too far in that direction, in a way that was
 <details>
 <summary>Slopped table of the day: Jonny’s complaints in his post against complaining</summary>
 
-| Category | Complaint |
+| What he complains about | Complaint |
 |---|---|
 | Complaining | It’s lazy, cowardly, and sinful |
 | People who complain around him | They point his attention at something bad, which makes his life worse |
@@ -43,6 +43,28 @@ Several things:
 1. If you don’t complain, other people miss out on relevant information. You shouldn’t be required to offer a solution to point out a problem.
 2. Complaining about something means you care about something. The opposite of complaining isn’t magically fixing everything, it’s apathy.
 3. If you power through things without complaining, the problem doesn’t disappear just because you don’t pay attention to it. You just lose touch with it.
+
+Some examples:
+
+- If you don’t complain about the dishes in the sink and just put them in the dishwasher, your flatmates won’t know that it bothers you, and resentment will build up. If you complain, they’ll know about it, and be more likely to put them in the dishwasher directly, especially if they care about you.
+
+- From Jonny’s post:
+
+  > You’re angry at your boss because they criticised something you worked hard on, so you come home and vent to your partner: “my manager is incompetent! I have no idea how they managed to get promoted above me, when they make such poor decisions. They’re a total moron, every day I feel like God must be playing a cruel joke on me by forcing me to have to deal with their bullshit.” Instead, you could say to your partner: “I’m upset because I feel undervalued at work, despite the fact that I’m trying hard. It is causing me to have feelings of inadequacy that I’m struggling to work through. Will you hold me while I cry?”
+
+  Extremely often it’s a mix of both, and your manager _is_ somewhat incompetent! It’s often the case! It’s hard to be a manager! You often have less information than the people you’re leading, have to make decisions with very limited time, and are often wrong in ways that might be clear to the people you’re trying to support! If you don’t complain about your manager, just blame it entirely on your feelings, and cry about it with your partner, it’s going to be extremely bad for the company (your manager’s decisions will get no pushback, so the organization won’t learn that there were tradeoffs involved), for your manager (they won’t know that you think they made a poor choice), and for you (you won’t quit your job, or discuss it with your manager to understand their perspective and learn). I think at work I really didn’t complain enough about things until a few months ago and it was a huge mistake that cost me and the company a lot.
+
+- If I don’t complain about the cold/some discomfort/some unmet need, and I just let myself forget/ignore it, it doesn’t magically go away and stop existing. Complaining makes it more likely that I remember it and take action to fix it (e.g. buy and use gloves).
+
+- From Jonny’s post:
+
+  > Social media bad. OK, sure — then why do more than half the world’s population use it?
+
+  Social media _is_ bad in many ways, and it’s important to complain about it in public and in private, so that people are more aware of its negative aspects, risks, and costs, and can make a more informed choice on how much effort to put into resisting it. It makes me sad and angry to see friends and relatives lose a double-digit percentage of their lives scrolling it! It’s virtuous to complain publicly about this so we build common knowledge that this is bad. Social media is also good in many ways, but it’s still valuable to raise awareness of the negatives and help people reclaim their lives from it.
+
+  > Major political party bad. OK, sure — then why do half your country vote for them every four years?
+
+  Major political parties _are_ bad in many ways! It’s important to complain and build common knowledge and advocate that those things are bad and as a society we don’t want them! The things we complain about influence how people around us think, act, and vote.
 
 [^quotes]: Some quotes:\
     • “A pessimist sees the difficulty in every opportunity. An optimist sees the opportunity in every difficulty.” [Some guy before 1919](https://quoteinvestigator.com/2017/07/26/optimist/)\
