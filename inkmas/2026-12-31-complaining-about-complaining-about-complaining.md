@@ -43,8 +43,9 @@ Whenever I felt an instinct to complain about something, I’d notice and fix th
 Several reasons:
 
 1. If you don’t complain, other people miss out on relevant information. You shouldn’t be required to offer a solution to point out a problem.
-2. Complaining about something means you care about something. The opposite of complaining isn’t magically fixing everything, it’s apathy.
-3. If you power through things without complaining, the problem doesn’t disappear just because you don’t pay attention to it. You just lose touch with it.
+2. After I complain about something, I often realize that I had completely misunderstood it or missed important context. If I hadn’t complained, I wouldn’t have realized.
+3. Complaining about something means you care about something. The opposite of complaining isn’t magically fixing everything, it’s apathy.
+4. If you power through things without complaining, the problem doesn’t disappear just because you don’t pay attention to it. You just lose touch with it.
 
 Some examples:
 
