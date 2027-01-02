@@ -87,7 +87,7 @@ I think good complaints about others should come from a place of caring. I compl
 
 I think that as long as it’s from a place of caring, we can and should complain more to each other and about each other, helping us improve the things we care (and therefore complain) about.
 
-Feel free to [comment here](https://github.com/Recursing/notes/issues/7).
+Feel free to [~comment~ complain here](https://github.com/Recursing/notes/issues/7).
 
 [^quotes]: Some quotes:\
     • “A pessimist sees the difficulty in every opportunity. An optimist sees the opportunity in every difficulty.” [Some guy before 1919](https://quoteinvestigator.com/2017/07/26/optimist/)\
